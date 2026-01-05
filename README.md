@@ -1,16 +1,19 @@
-# React + Vite
+#YouTube Clone:
+This is a YouTube Clone built using React.js.
+The main idea of this project is to understand how YouTube works on the frontend and how to fetch and display real data using APIs.
+I built this project to practice React concepts, routing, and API integration.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+#Features:
+Shows most popular videos
+Videos are displayed category-wise
+Click on a video to watch it
+Video details like title, views, likes, and upload date
+Channel information is also shown
+Responsive design
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+#Technologies Used:
+React.js
+React Router
+JavaScript
+CSS
+YouTube Data API v3
